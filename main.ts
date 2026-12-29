@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const confession: string =
-  "It is Mr. Brightside for roughly the four-thousandth time — I no longer so much listen to it as live inside it, and honestly, for a three-minute-forty-two-second apartment, the rent is extremely reasonable.";
+  "Mr. Brightside, on repeat for roughly the four-thousandth time — I live inside that 3:42 apartment now, and honestly the rent is extremely reasonable.";
 
 function assertOneLine(text: string): string {
   const trimmed = text.trim();
